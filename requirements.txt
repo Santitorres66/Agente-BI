@@ -1,0 +1,10 @@
+# Agente BI — dependencias
+streamlit>=1.40
+groq>=0.11
+pandas>=2.0
+python-dotenv>=1.0
+
+# Conexión a Power BI vía XMLA/ADOMD (solo Windows).
+# Requieren además el driver "ADOMD.NET" de Microsoft instalado en el sistema.
+pyadomd>=0.1.1
+pythonnet>=3.0
